@@ -221,7 +221,7 @@
     <script>
       "use strict";
 
-      /* ===== 献立データ（2026年11月27日時点） ===== */
+      /* ===== 献立データ（2026年11月30日時点） ===== */
       var MENUS = {
         "2026-10-27": { items: [
           { name: "長ねぎと豚肉のオイバター炒め", role: "main" },
@@ -335,6 +335,18 @@
           { name: "鮭のホイル焼き", role: "main" },
           { name: "まいたけと油揚げの味噌汁", role: "side" },
           { name: "野菜サラダ", role: "side" }
+        ] },
+        "2026-11-30": { items: [
+          { name: "ハンバーグ濃厚デミグラスソース", role: "main" },
+          { name: "豆腐とえのきのスープ", role: "side" },
+          { name: "ほうれん草のごま和え", role: "side" },
+          { name: "春雨の中華風サラダ", role: "side" }
+        ] },
+        "2026-12-01": { items: [
+          { name: "さばの塩焼き", role: "main" },
+          { name: "ニラ玉の和風スープ", role: "side" },
+          { name: "中華風ゴマドレッシングのトマトサラダ", role: "side" },
+          { name: "かぼちゃの煮物", role: "side" }
         ] }
       };
 
@@ -480,6 +492,9 @@
   },
   "ミートソース風シャクシュカ": {
     "img": "img/187.jpg"
+  },
+  "ニラ玉の和風スープ": {
+    "img": "img/168.jpg"
   },
   "長ねぎと豚肉のオイバター炒め": {
     "img": "img/360.jpg"
@@ -924,9 +939,6 @@
   },
   "ニラ玉": {
     "img": "img/167.jpg"
-  },
-  "ニラ玉の和風スープ": {
-    "img": "img/168.jpg"
   },
   "ニンニク麹": {
     "img": "img/169.jpg"
@@ -1594,9 +1606,10 @@
   "ミートソース風シャクシュカ": "recipes/187.html",
   "鮭のホイル焼き": "recipes/370.html",
   "まいたけと油揚げの味噌汁": "recipes/93.html",
-  "切り干し大根でサラダ": "recipes/206.html",
-  "春雨の中華風サラダ": "recipes/257.html",
   "豆腐とえのきのスープ": "recipes/318.html",
+  "春雨の中華風サラダ": "recipes/257.html",
+  "ニラ玉の和風スープ": "recipes/168.html",
+  "切り干し大根でサラダ": "recipes/206.html",
   "きのこ鍋": "recipes/37.html",
   "チキン南蛮": "recipes/401.html",
   "豚肉の生姜焼き": "recipes/341.html",
@@ -1745,7 +1758,6 @@
   "ニラ漬け": "recipes/165.html",
   "ニラ焼きそば": "recipes/166.html",
   "ニラ玉": "recipes/167.html",
-  "ニラ玉の和風スープ": "recipes/168.html",
   "ニンニク麹": "recipes/169.html",
   "ネギとちくわのぬた": "recipes/170.html",
   "ネギ塩豚丼材料 (２人分)": "recipes/171.html",
@@ -2073,7 +2085,7 @@
           '<span class="mc-sub">' + p.y + "年" + p.m + '月の献立をカレンダーで見られます</span>' +
           '<span class="mc-arrow">カレンダーを開く ›</span></button>';
         html += "</div>";
-        html += '<p class="snapshot-note">このページは2026年11月27日時点の献立を表示しています。11月29日（日）までの献立が入っています。</p>';
+        html += '<p class="snapshot-note">このページは2026年11月30日時点の献立を表示しています。12月1日（火）までの献立が入っています。</p>';
         app.innerHTML = html;
       }
 
