@@ -221,7 +221,7 @@
     <script>
       "use strict";
 
-      /* ===== 献立データ（2026年11月30日時点） ===== */
+      /* ===== 献立データ（2026年12月2日時点） ===== */
       var MENUS = {
         "2026-10-27": { items: [
           { name: "長ねぎと豚肉のオイバター炒め", role: "main" },
@@ -346,6 +346,18 @@
           { name: "麻婆茄子", role: "main" },
           { name: "豚汁", role: "side" },
           { name: "冷奴", role: "side" }
+        ] },
+        "2026-12-02": { items: [
+          { name: "さばの塩焼き", role: "main" },
+          { name: "なめこと油揚げの味噌汁", role: "side" },
+          { name: "ほうれん草のごま和え", role: "side" },
+          { name: "かぼちゃの煮物", role: "side" }
+        ] },
+        "2026-12-03": { items: [
+          { name: "ハンバーグ濃厚デミグラスソース", role: "main" },
+          { name: "中華風ゴマドレッシングのトマトサラダ", role: "side" },
+          { name: "豆腐とえのきのスープ", role: "side" },
+          { name: "切干大根とひじきの炒め煮", role: "side" }
         ] }
       };
 
@@ -1608,9 +1620,10 @@
   "うずら照り焼きミートボール": "recipes/9.html",
   "ツナサラダ": "recipes/150.html",
   "麻婆茄子": "recipes/395.html",
+  "豆腐とえのきのスープ": "recipes/318.html",
+  "切干大根とひじきの炒め煮": "recipes/207.html",
   "切り干し大根でサラダ": "recipes/206.html",
   "春雨の中華風サラダ": "recipes/257.html",
-  "豆腐とえのきのスープ": "recipes/318.html",
   "きのこ鍋": "recipes/37.html",
   "チキン南蛮": "recipes/401.html",
   "豚肉の生姜焼き": "recipes/341.html",
@@ -1790,7 +1803,6 @@
   "冷やし塩レモンうどん": "recipes/202.html",
   "冷やし豆乳担々うどん": "recipes/203.html",
   "冷凍水餃子を牛乳で煮てチーズ入れたら": "recipes/204.html",
-  "切干大根とひじきの炒め煮": "recipes/207.html",
   "半熟煮卵": "recipes/208.html",
   "卵とウィンナーの炒め物": "recipes/210.html",
   "厚揚げとねぎのトロトロ煮": "recipes/212.html",
@@ -2084,7 +2096,7 @@
           '<span class="mc-sub">' + p.y + "年" + p.m + '月の献立をカレンダーで見られます</span>' +
           '<span class="mc-arrow">カレンダーを開く ›</span></button>';
         html += "</div>";
-        html += '<p class="snapshot-note">このページは2026年11月30日時点の献立を表示しています。12月1日（火）までの献立が入っています。</p>';
+        html += '<p class="snapshot-note">このページは2026年12月2日時点の献立を表示しています。12月3日（木）までの献立が入っています。</p>';
         app.innerHTML = html;
       }
 
